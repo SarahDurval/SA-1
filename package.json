@@ -1,0 +1,25 @@
+{
+  "name": "sa-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SarahDurval/SA-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SarahDurval/SA-1/issues"
+  },
+  "homepage": "https://github.com/SarahDurval/SA-1#readme",
+  "dependencies": {
+    "expose": "^0.1.4",
+    "express": "^5.2.1"
+  }
+}
